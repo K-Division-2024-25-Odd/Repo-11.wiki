@@ -1,5 +1,9 @@
 # 7.1 SPRINT 1
-![WhatsApp Image 2025-01-05 at 2 17 40 PM](https://github.com/user-attachments/assets/ecd11e90-b25a-4386-bcef-6b0d3868ccc9)
+![image](https://github.com/user-attachments/assets/1b31920c-d85d-4769-b77f-55c870647ec6)
+
+
+![image](https://github.com/user-attachments/assets/18249534-7896-4755-b4c0-79255b772e0a)
+
 
 # 7.2 SPRINT 2
 ![WhatsApp Image 2025-01-05 at 2 17 40 PM (2)](https://github.com/user-attachments/assets/b11cefe3-6380-45af-adcc-7858f6b87099)
